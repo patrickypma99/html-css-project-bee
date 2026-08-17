@@ -1,0 +1,181 @@
+	<!DOCTYPE html>
+	
+    
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+            <title>Patrick's Travelblog</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">
+        </head>
+		
+	<body>
+                            <!-- lijst van interactieve knoppen die je kan drukken boven aan de pagina -->
+        <nav>
+            <div class="nav-container">
+
+                <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search..." onkeydown="searchEnter(event)">
+                    <button onclick="searchWebsite()">Search</button>
+                </div>
+
+            </div>
+        </nav>
+        <div class="achtergrond1">
+            <h1>Activities</h1>
+            
+            <div class="activities1">
+                
+                <div class="activities1-text">
+                <h2>Scuba Diving</h2>
+                <p>One of my favorite things to do when I travel
+                to tropical countries is Scuba Diving. I retrieved my
+                diving certificate in Koh Tao, Thailand. It cost about
+                €300 to get your open water certificate. Look for a PADI
+                diving shop anywhere near the coast in a tropical country
+                and you can easily get your certificate there.    
+                </p>
+                <p>First you will learn in a pool the basics of Scuba diving
+                techniques, like how to remove water from your mask and how to
+                retrieve your regulater in case you lose it. After a few pool 
+                sessions you go into the ocean. It is like you step into a whole
+                new universe while floating through the water. You will see plants
+                and sea creatures you have never even heard of.
+                </p>
+                </div>
+            <img src="images/Scuba.jpg" alt="Scuba">
+            </div>
+            
+            <div class="activities2">
+            
+                <video class="berg-video" controls width="300">
+                <source src="images/berg-vid1.mp4" type="video/mp4">
+                </video>
+                <div class="activities2-text">
+                <h2>Mountain Climbing</h2>
+                <p>One of the most challenging things I have done
+                is mountain climbing. It is like walking up a stairs
+                for multiple kilometers. But once you reach the summit
+                of the mountain it feels very rewarding. This video 
+                was on the summit of Mount Kilimanjaro (5895M) in Tanzania
+                </p>
+                <p>Some mountains don't require any technical skills to climb.
+                It is just a hike to the top which is a challenge already. I
+                climbed a mountain Huayna Potosi (6088M) in Bolivia where there 
+                was little training required in order to climb the mountain.
+                </p>
+
+                </div>
+            </div>
+            <div class="activities1">
+                <div class="activities1-text">
+                <h2>Surfing</h2>
+                <p>Surfing is a very physical intense sport and mentally very
+                    relaxing. 90% of the time you're just swimming out there in
+                    the ocean to get a nice position to catch a wave. You will
+                    patiently wait out there in the ocean for a huge wave to come.
+                    Once you see that perfect wave, you give everything you got
+                    to catch that wave. Once you're ridding that perfect wave, you 
+                    feel incredibly good and feel the power of the ocean
+                    on a surfboard.
+                </p>
+                <p>I tried surfing for the first time in Australia but the waves were 
+                    to intense for me. Then I tried again in Sri Lanka where the waves
+                    were a little bit lower and it is good for beginners to get a feel for it.
+                    I tried surfing in Mirissa in Sri Lanka and had a great time there.
+                </p>
+            
+            </div>
+                <img src="images/Srilanka.jpg" alt="SriLankaa">
+            </div>
+            
+            <div class="activities2">
+            
+                <img src="images/Kitesurf.jpg" alt="Kitesurf">
+                <div class="activities2-text">
+                <h2>Kite Surfing</h2>
+                <p>
+                Kitesurfing is not a very physical sport but very technical.
+                The art of kitesurfing is to control your kite in a specific way
+                so it takes you forward. The first few lessons you will pay attention
+                to how to control your kite. Once you know how to move your kite properly
+                you will get into the ocean and try to let te wind take you along. It takes
+                a few practices the first few times. If you're able to stand properly 
+                the wind feels very powerfull and it takes you into the ocean.
+                </p>
+                <p>
+                I learned how to kitesurf in Paracas, Peru. I'm still not very good at it,
+                but I am able to stand and sail for a bit. I would 
+                love to try more kitesurfing and try to make some jumps.
+                </p>
+
+                </div>
+            </div>
+
+            <div class="activities1">
+                
+                <div class="activities1-text">
+                <h2>Trekking</h2>
+                <p>The best way to meet people. In hostels you can meet people
+                and decide together to go for a trek. This picture was on the 
+                Salkantay Trek in Peru. It is the trek that takes you to Machu 
+                Picchu. We did it without a tour guide and just took enough food 
+                with us. Along the way you will find places where you can sleep and 
+                eat.   
+                </p>
+                <p>Make sure you have proper shoes when you go trekking. Because
+                    blisters are not uncommon and it is just usefull for slippery
+                    enviroments. If you do trekking together with people, you enjoy
+                    the surroundings and you will have deep conversations with 
+                    people you do the treks with. 
+                </p>
+                </div>
+            <img src="images/Trekking.jpg" alt="Trekking">
+            </div>
+
+            <button class="like-button" onclick="like()">Like</button>
+        
+        
+        </div>
+
+        <script src="script.js"></script> 
+
+            <footer>
+                <p>Follow me on socialmedia</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/facebook.png" alt="facebook">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank">
+                        <img src="images/youtube.png" alt="youtube">
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="images/instagram.png" alt="instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="images/tiktok.png" alt="tiktok">
+                    </a>
+                </div>
+                <p>@ 2026 Website opdracht</p>
+                <p>Gemaakt door Patrick</p>
+            </footer>
+	</body>
+	</html>
+
+    

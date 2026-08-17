@@ -1,0 +1,195 @@
+	<!DOCTYPE html>
+	
+    
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+            <title>Patrick's Travelblog</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">
+        </head>
+		
+	<body>
+                            <!-- lijst van interactieve knoppen die je kan drukken boven aan de pagina -->
+        <nav>
+            <div class="nav-container">
+
+                <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search..." onkeydown="searchEnter(event)">
+                    <button onclick="searchWebsite()">Search</button>
+                </div>
+
+            </div>
+        </nav>
+
+        <div class="achtergrond1">
+            <h1>Destinations</h1>
+
+        
+            <div class="reis">
+        
+                <div class="reis-content">
+
+                    <div class="reis-text">
+
+                    <h2>First backpacking trip</h2> 
+
+                        <ul>
+                            <li class="destinations"><img src="/images/Thailand.png">Thailand (2018/2019)</li>
+                            <li class="destinations"><img src="/images/Cambodia.png">Cambodia (2019)</li>
+                            <li class="destinations"><img src="/images/Vietnam.png">Vietnam (2019)</li>
+                            <li class="destinations"><img src="/images/Philippines.png">Philippines (2019)</li>
+                        </ul>
+
+                        <p>This was my first solo trip ever. I was nervous and had no idea what to expect. 
+                            I went to Bangkok and stayed in a hostel. The first few days were a bit tough, 
+                            since it took some getting used to at the start. But at some point I met people 
+                            in Chiang Mai, which made me feel more comfortable and I ended up having a great time.
+                        </p>
+                    </div>
+
+                        <div class="fotos">
+                            <img class="voorstelling" src="images/Trip1/Destinations1.1.png">
+                            <button class="vorrige" onclick="previousDestinationsSlide(0)">❮</button>
+                            <button class="volgende" onclick="nextDestinationsSlide(0)">❯</button> 
+                        </div>
+                    
+
+                </div>
+            </div>
+
+             <div class="reis">
+
+            <div class="reis-content">
+
+            <div class="reis-text">
+
+                <h2>Second backpacking trip</h2>
+
+                    <ul> 
+                        <li class="destinations"><img src="/images/Australia.png">Australia (2019/2020)</li>
+                        <li class="destinations"><img src="/images/Malaysia.png">Malaysia (2020)</li>
+                        <li class="destinations"><img src="/images/Brunei.png">Brunei (2020)</li>
+                        <li class="destinations"><img src="/images/Singapore.png">Singapore (2020)</li>
+                        <li class="destinations"><img src="/images/Sri Lanka.png">Sri Lanka (2020)</li>
+                    </ul>
+                    <p> After I got home from my first trip, I knew right away: I'm going to save up money for a while and then travel again. 
+                        I started in Australia, where I visited someone I'd met in Thailand on my first trip. 
+                        It was March 2020, so the lockdown went into effect, which forced me to go back home. I was really bummed out about it.
+
+                    </p>
+            </div>
+
+                    <div class="fotos">
+                        <img class="voorstelling" src="images/trip2/Destinations2.1.png">
+                        <button class="vorrige" onclick="previousDestinationsSlide(1)">❮</button>
+                        <button class="volgende" onclick="nextDestinationsSlide(1)">❯</button> 
+                    </div>
+
+             </div>
+
+             </div>
+
+            <div class="reis">
+
+
+             <div class="reis-content">
+
+                <div class="reis-text">
+
+                <h2>Third backpacking trip</h2>
+
+                    <ul> 
+                        <li class="destinations"><img src="/images/Peru.png">Peru (2022)</li>
+                        <li class="destinations"><img src="/images/Bolivia.png">Bolivia (2022)</li>
+                    </ul>
+                    <p>I got fired from my job while working from home during the lockdown. 
+                        I really didn't like working from home. So I looked into whether there 
+                        was still a way to travel during the lockdown. And then, in February 2022, 
+                        I went to Lima, Peru. This trip was an unforgettable experience.
+                    </p>
+                </div>
+
+                    <div class="fotos">
+                        <img class="voorstelling" src="images/Trip3/Destinations3.1.png">
+                        <button class="vorrige" onclick="previousDestinationsSlide(2)">❮</button>
+                        <button class="volgende" onclick="nextDestinationsSlide(2)">❯</button> 
+                    </div>
+                    
+
+
+             </div>
+             </div>
+
+            <div class="reis">
+
+             <div class="reis-content">
+
+                <div class="reis-text">
+
+                <h2>Trip to Africa</h2>
+
+                <ul> 
+                    <li class="destinations"><img src="/images/Tanzania.png">Tanzania (2026)</li>
+                </ul>
+                <p>After traveling three times for a longer period, I no longer feel like saving 
+                    up as much as possible just to quit my job again. But I still enjoy traveling, 
+                    just for shorter periods now. This was my first time in Africa, and it changed my 
+                    worldview quite a bit. Beautiful nature, friendly people, and there's a lot you can 
+                    arrange in Tanzania as long as you have money.
+                </p>
+
+                </div>
+
+                <div class="fotos">
+                    <img class="voorstelling" src="images/Trip4/Destinations4.1.png">
+                    <button class="vorrige" onclick="previousDestinationsSlide(3)">❮</button>
+                    <button class="volgende" onclick="nextDestinationsSlide(3)">❯</button> 
+                </div>
+
+            </div>
+            </div>
+             <button class="like-button" onclick="like()">Like</button>
+       
+        </div>
+            <script src="script.js"></script>
+
+            <footer>
+                <p>Follow me on socialmedia</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/facebook.png" alt="facebook">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank">
+                        <img src="images/youtube.png" alt="youtube">
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="images/instagram.png" alt="instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="images/tiktok.png" alt="tiktok">
+                    </a>
+                </div>
+                <p>@ 2026 Website opdracht</p>
+                <p>Gemaakt door Patrick</p>
+            </footer>
+	</body>
+	</html>
+
+    

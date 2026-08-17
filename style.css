@@ -1,0 +1,549 @@
+	
+    body {
+	    background-color: rgb(59, 176, 212);
+        font-family: "Macondo", cursive;
+        font-weight: 400;
+        font-style: normal;
+        position: center;
+    }
+    h1{
+        position: center;
+        color: white;
+    }
+    h2{
+        color: white;
+    }
+	p{ 
+        font-size: 20px;
+        color: rgb(250, 250, 250);
+        gap: 20px;
+    }
+    nav {
+        background-image: url("images/Banner.jpg");
+        background-size: cover;
+        background-position: center;
+        padding: 110px 100px;
+        align-items: center;
+        justify-content: center;
+    }
+    nav ul{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    nav .search {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    }
+
+    nav li {
+        display: inline-block;
+    }
+    nav a{
+        display: inline-block;        
+        padding: 15px 30px;
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        text-decoration: none;
+        border: 2px solid white;
+        border-radius: 8px;
+        transition: background-color 0.5s;
+    }
+    nav a:hover {
+        background-color: white;
+        color: black;
+    }
+    /* style van de achtergrond waar informatie wordt laten zien */
+    .achtergrond1 {
+        background-color: rgb(0, 0, 0);
+        width: 70%;
+        max-width: 1000px;
+        margin: auto;
+        padding: 50px;
+        border-radius: 10px;
+        border: 2px solid white;
+        text-align: center;
+        position: relative;
+    }
+    /*style van de foto's op de home pagina */
+    .achtergrond1 img {
+        width: 80%;
+        max-width: 100%;
+        height: 600px;
+        object-fit: cover;
+
+        border: 2px solid white;
+        border-radius: 10px;
+        
+    }
+    /*style van de knoppen op de home pagina */
+    .achtergrond1 button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: black;
+        color: white;
+        border: 2px solid white;
+        padding: 15px;
+        font-size: 25px;
+        cursor: pointer;
+        z-index: 10;
+    }
+    .prev {
+        left: 81%;
+    }
+    .next {
+        right: 81%;
+    }
+    .achtergrond1 button:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .kili{
+        width: 500px;
+        height: auto;
+        position: left;
+        border-radius: 10px;
+        border: 2px solid rgb(249, 249, 249);
+    }
+    /* style van de search balk op de nav bar */
+    .search {
+        display: flex;
+        gap: 8px;
+    }
+    .search input {
+        padding: 12px;
+        width: 180px;
+        border: 2px solid black;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+
+    .search button {
+        padding: 12px 15px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    /* style for the contact form on contact.html page */
+  .contactform {
+        background-color: rgb(59, 176, 212);
+        width: 50%;
+        max-width: 700px;
+        margin: 50px auto;
+        padding: 50px;
+        border-radius: 10px;
+        border: 2px solid rgb(255, 255, 255);
+        text-align: center;
+    }
+
+    .contactform h1 {
+        font-family: "Macondo", cursive;
+    }
+
+    .contactform form {
+        text-align: left;
+    }
+
+    .contactform label {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .contactform input,
+    .contactform textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        box-sizing: border-box;
+        border: 2px solid black;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+   .contactform button {
+        position: inherit;
+        display: block;
+        margin-top: 50px;
+        padding: 12px 25px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .contactform button:hover {
+        background-color: gray;
+    }
+    /* style van de banner */
+    .banner {
+        height: 350px;
+        background-image: url("images/Banner.jpg");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+    }
+    /* style van de text op activities.html pagina */
+    .activities1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .activities1-text {
+        text-align: justify;
+        width: 90%;
+        margin: 10px;
+    } 
+    .activities1 img {
+        width: 300px;
+        height: auto;
+    }
+    /* style van de video en text op activities.html pagina */
+    .berg-video{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        border: 2px white;
+        border-radius: 10px;
+    }
+    .berg-video video{
+        width: 300px;
+        height: auto;
+   }
+   .activities2{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+   }
+    .activities2-text {
+        width: 90%;
+        text-align: justify;
+        margin: 10px;
+   }
+/* like button style and posistion */
+    .achtergrond1 .like-button {
+        position: static;
+        display: block;
+        margin-top: 40px;
+        margin-bottom: auto;
+        padding: 12px 25px;
+        background-color: rgb(255, 254, 254);
+        color: rgb(0, 0, 0);
+        border: 2px solid white;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .achtergrond1 .like-button:hover {
+        background-color: gray;
+        }
+/* style from de blog text */
+    .achtergrond1 .blogtext{
+        text-align: justify;
+        position: left;
+     }
+/* style from the about text */
+     .achtergrond1 .about{
+        display: absolute;
+        align-items: center;
+        justify-content: space-between;
+        text-align: justify;
+        position: left;
+        
+     }
+/* style from destination list */
+     .achtergrond1 .destinations {
+        color: white;
+        text-align: left;
+        font-size: 20px;
+        position: relative;
+        top: 100%;
+        margin-top: 0;
+     }
+/*style van de vlaggen op destination pagina */
+.achtergrond1 .destinations img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* style van de foto's op de destination pagina */
+
+.achtergrond1 .reis {
+    margin-bottom: 50px;
+}
+
+.achtergrond1 .reis-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: justify;
+}
+
+.achtergrond1 .reis-text {
+    flex: 1;
+}
+
+.achtergrond1 .reis-text h2 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.achtergrond1 .reis-text ul {
+    margin: 20px 0 0 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.achtergrond1 .reis-text li {
+    padding-left: 0;
+    margin-left: 0;
+    display: flex;         
+    align-items: center;
+    gap: 8px;
+}
+
+.achtergrond1 .fotos {
+    position: relative;
+    width: 400px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.achtergrond1 .voorstelling {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    border: 2px solid white;
+}
+
+/* style van de knoppen op destinations pagina */
+.achtergrond1 .vorrige,
+.achtergrond1 .volgende {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background-color: black;
+    color: white;
+
+    border: 2px solid white;
+    padding: 15px;
+    font-size: 25px;
+
+    cursor: pointer;
+    z-index: 10;
+}
+
+.achtergrond1 .vorrige {
+    left: 10px;
+}
+
+.achtergrond1 .volgende {
+    right: 10px;
+}
+
+/* style van de footer */
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+/* style van de footer socialmedia logo's */
+.socials img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 70%;
+    margin-right: 10px;
+}   
+.socials a {
+    text-decoration: none;
+    display: inline-block;
+    line-height: 0;
+}
+
+/* houdt de hamburger menu verborgen op desktop en ipad site */
+.menu-button {
+    display: none;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-button {
+    display: none;
+}
+/* css style voor tablets */
+
+@media (max-width: 1100px) {
+
+    nav {
+        padding: 80px 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+
+    .achtergrond1 {
+        width: 80%;
+        padding: 30px;
+    }
+
+    .reis-content {
+        gap: 20px;
+    }
+
+    .achtergrond1 .voorstelling {
+        width: 300px;
+        height: 250px;
+    }
+}
+
+
+/* css style voor mobiel */
+
+@media (max-width: 900px) {
+
+
+/* style voor hamburger menu en search bar op de juiste plek */
+    .nav-container {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        position: relative;
+    }
+
+    .menu-button {
+        display: block;
+        padding: 10px 15px;
+        font-size: 25px;
+        background-color: rgba(0, 0, 0, 0.6);
+        color: white;
+        border: 2px solid white;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .search {
+        display: flex;
+        gap: 5px;
+    }
+
+    #nav-menu {
+        display: none;
+        top: 100%;
+        
+        position: absolute;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        z-index: 1000;
+        margin-top: 15px;
+        margin-left: 0;
+        background-color: rgb(59, 176, 212);
+        background-size: contain;
+        justify-self: start;
+        border: 2px solid white;
+        border-radius: 8px;
+    }
+
+    #nav-menu a {
+        margin-left: 0;
+    }
+
+    #nav-menu.show {
+        display: flex;
+    }
+
+/* positie van de foto's op de desitnation pagina */
+    .achtergrond1 .reis-content {
+        display: block;
+    }
+
+    .achtergrond1 .fotos {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .achtergrond1 .voorstelling {
+        width: 100%;
+        max-width: 400px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto;
+    }
+
+/* positie van de foto's en video op de activities pagina */
+    .achtergrond1 .activities1,
+    .achtergrond1 .activities2 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .achtergrond1 .activities1-text,
+    .achtergrond1 .activities2-text {
+        order: 1;
+    }
+
+    .achtergrond1 .activities1 img,
+    .achtergrond1 .activities2 img,
+    .achtergrond1 .berg-video {
+        order: 2;
+    }
+
+    .achtergrond1 .activities1 img,
+    .achtergrond1 .activities2 img {
+        width: 100%;
+        max-width: 300px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin: 20px auto 0;
+    }
+
+    .achtergrond1 .berg-video {
+        width: 100%;
+        max-width: 300px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin: 20px auto 0;
+    }
+
+    #slide {
+        width: 95%;
+        max-height: 400px;
+    }
+}

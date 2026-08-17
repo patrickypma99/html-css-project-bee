@@ -1,0 +1,82 @@
+	<!DOCTYPE html>
+	
+    
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <title>Patrick's Travelblog</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">
+        </head>
+		
+	<body>
+                            <!-- lijst van interactieve knoppen die je kan drukken boven aan de pagina -->
+        <nav>
+            <div class="nav-container">
+
+                <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search..." onkeydown="searchEnter(event)">
+                    <button onclick="searchWebsite()">Search</button>
+                </div>
+
+            </div>
+        </nav>
+        <div class="achtergrond1">
+            <h1>About</h1>
+            <div class="about">
+            <p>I'm Patrick and I'm 27 years old. I really like to travel. 
+                It al started when I was 19 years old and dropped out of college 
+                when I was studying Civil Engineering. I didn't like 
+                what I was doing and made an attempt to study Psychology.
+                I dropped out again after 2 weeks and I had no idea what to do 
+                with my life. So I decided to pack a backpack, buy a one way ticket
+                to Bangkok and see what happens. It is one of the best choices I have 
+            made in my life and I would like to share with you my experience </p>
+            <p>I like exploring new things and do things sponteanously. The thing I
+                enjoy the most about traveling is meeting new people. Besides that I
+                like to do scuba diving, climb mountains, surfing or hike through the jungle and mountains.
+            </p>
+            </div>
+
+        </div>
+
+            <script src="script.js"></script>
+
+            <footer>
+                <p>Follow me on socialmedia</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/facebook.png" alt="facebook">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank">
+                        <img src="images/youtube.png" alt="youtube">
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="images/instagram.png" alt="instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="images/tiktok.png" alt="tiktok">
+                    </a>
+                </div>
+                <p>@ 2026 Website opdracht</p>
+                <p>Gemaakt door Patrick</p>
+            </footer>
+	</body>
+	</html>
+
+    

@@ -1,0 +1,90 @@
+	<!DOCTYPE html>
+	
+    
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+            <title>Patrick's Travelblog</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">      
+        </head>
+
+		
+	<body>
+                    <!-- lijst van interactieve knoppen die je kan drukken boven aan de pagina -->
+        <nav>
+            <div class="nav-container">
+
+                <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search..." onkeydown="searchEnter(event)">
+                    <button onclick="searchWebsite()">Search</button>
+                </div>
+
+            </div>
+        </nav>
+        
+        <div class="achtergrond1">
+            <h1>Contact</h1>
+        
+            <p>Fill in this contact form to reach out to me. I will respond within a day!</p>
+            <div class="contactform">
+                    <form onsubmit="sendMessage(event)">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+
+            <button type="submit">Send Message</button>
+            </div>
+        </form>
+
+        </div>
+            <script src="script.js"></script>
+
+            <footer>
+                <p>Follow me on socialmedia</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/facebook.png" alt="facebook">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank">
+                        <img src="images/youtube.png" alt="youtube">
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="images/instagram.png" alt="instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="images/tiktok.png" alt="tiktok">
+                    </a>
+                </div>
+                <p>@ 2026 Website opdracht</p>
+                <p>Gemaakt door Patrick</p>
+            </footer>
+	</body>
+	</html>
+
+    

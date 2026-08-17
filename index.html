@@ -1,0 +1,79 @@
+	<!DOCTYPE html>
+	
+    
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            
+            <!-- de titel van de website en linkjes voor de lettertype -->
+            <title>Patrick's Travelblog</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="style.css">
+        </head>
+		
+	<body>
+
+                    <!-- lijst van interactieve knoppen die je kan drukken boven aan de pagina -->
+        <nav>
+            <div class="nav-container">
+
+                <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search..." onkeydown="searchEnter(event)">
+                    <button onclick="searchWebsite()">Search</button>
+                </div>
+
+            </div>
+        </nav>
+      
+        <div class="achtergrond1">
+            <h1>Welcome to my travel blog!</h1>
+        
+            <!-- foto's en knoppen waarmee je meerdere foto's kan zien -->
+            
+            <img id="slide" class="kili" src="images/Voorpagina.jpg">
+            <div class="image-container">
+                <button class="prev" onclick="previousHomeSlide()">❯</button>
+                <button class="next" onclick="nextHomeSlide()">❮</button>
+                </div>
+            <p>On this website I share you my stories, experiences and the in and outs about traveling</p>
+
+        </div>
+            <script src="script.js"></script>
+
+            <footer>
+                <p>Follow me on socialmedia</p>
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/facebook.png" alt="facebook">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank">
+                        <img src="images/youtube.png" alt="youtube">
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <img src="images/instagram.png" alt="instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/" target="_blank">
+                        <img src="images/tiktok.png" alt="tiktok">
+                    </a>
+                </div>
+                <p>@ 2026 Website opdracht</p>
+                <p>Gemaakt door Patrick</p>
+            </footer>
+	</body>
+	</html>
+
+    
